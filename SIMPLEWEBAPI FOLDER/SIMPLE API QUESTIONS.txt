@@ -1,0 +1,69 @@
+📝 Beginner Exam: Minimal ASP.NET Core Web API (Without EF Core)
+Part A: Folder Structure (Conceptual)
+Draw or describe the folder structure for a minimal Web API project that includes:
+
+Controllers
+
+DTOs
+
+Models
+
+Services (interfaces + implementations)
+
+Repositories (interfaces + implementations)
+
+Program.cs
+
+👉 Question: Why is it useful to separate services and repositories instead of putting all logic in the controller?
+
+Part B: Models and DTOs
+Create a simple Product model with properties: Id, Name, and Price.
+
+Create a ProductDto that only contains Name and Price.
+
+👉 Question: Why do we use a DTO instead of directly exposing the model?
+
+Part C: Repository Layer
+Write an interface IProductRepository with two methods:
+
+IEnumerable<Product> GetAll();
+
+void Add(Product product);
+
+Implement ProductRepository using an in-memory list (no EF Core). Example:
+
+csharp
+private static List<Product> _products = new List<Product>();
+👉 Question: What happens if you restart the application when using an in-memory list?
+
+Part D: Service Layer
+Write an interface IProductService with methods:
+
+IEnumerable<Product> GetAllProducts();
+
+void CreateProduct(ProductDto dto);
+
+Implement ProductService so it calls the repository methods.
+
+👉 Question: Why should the controller call the service instead of directly calling the repository?
+
+Part E: Controller
+Create a ProductController with two endpoints:
+
+GET /api/product → returns all products
+
+POST /api/product → creates a new product
+
+👉 Question: What attribute do we use to mark a class as a Web API controller?
+
+Part F: Program.cs
+Register dependencies in Program.cs using AddScoped for repository and service.
+
+Map controllers with app.MapControllers();.
+
+👉 Question: What does AddScoped mean in dependency injection?
+
+🎯 Bonus Challenge
+Add a simple validation: prevent adding a product if the Price is less than 0.
+
+Return a BadRequest response in that case.
