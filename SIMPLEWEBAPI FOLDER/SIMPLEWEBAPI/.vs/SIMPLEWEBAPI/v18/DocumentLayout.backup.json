@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\simplewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:simplewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|c:\\users\\hp victus\\onedrive\\documents\\c#\\c# controllers understanding\\controllers\\simplewebapi folder\\simplewebapi\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63922433-CBA0-4518-9CB9-8F236A963E81}|SIMPLEWEBAPI.csproj|solutionrelative:dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-21T15:16:51.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:42:19.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:41:48.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA6wAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:03:42.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:57:23.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SIMPLEWEBAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\SIMPLEWEBAPI.csproj",
+              "RelativeDocumentMoniker": "SIMPLEWEBAPI.csproj",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\SIMPLEWEBAPI.csproj",
+              "RelativeToolTip": "SIMPLEWEBAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-21T13:36:29.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:42:52.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Services\\IProductService.cs",
+              "RelativeToolTip": "Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:43:18.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:41:03.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\HP VICTUS\\OneDrive\\Documents\\C#\\C# CONTROLLERS UNDERSTANDING\\CONTROLLERS\\SIMPLEWEBAPI FOLDER\\SIMPLEWEBAPI\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T13:40:44.55Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
