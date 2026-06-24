@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Task | Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav>
+        <a href="dashboard.html" class="brand">TaskManager</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="users.html">Users</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="add-task.html" class="active">Add Task</a>
+    </nav>
+
+    <div class="container">
+        <div class="flex-row">
+            <a href="tasks.html" class="btn btn-secondary btn-sm">&larr; Back to Tasks</a>
+        </div>
+
+        <h1>Add New Task</h1>
+
+        <div class="card">
+            <div id="task-alert" class="alert"></div>
+
+            <div class="form-group">
+                <label>Title <span style="color:red">*</span></label>
+                <input type="text" id="title" placeholder="Enter task title" maxlength="200" />
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="description" placeholder="Enter task description (optional)" maxlength="500"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Status <span style="color:red">*</span></label>
+                <select id="status">
+                    <option value="Todo">Todo</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Done">Done</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Assign To <span style="color:red">*</span></label>
+                <select id="userId">
+                    <option value="">-- Loading users... --</option>
+                </select>
+            </div>
+
+            <div style="display:flex; gap:12px; margin-top:8px">
+                <button class="btn btn-primary" id="btn-add-task" data-label="Create Task" onclick="addTask()">Create Task</button>
+                <a href="tasks.html" class="btn btn-secondary">Cancel</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+  async function addTask() {
+    const title       = document.getElementById('title').value.trim();
+    const description = document.getElementById('description').value.trim();
+    const status      = document.getElementById('status').value;
+    const userId      = parseInt(document.getElementById('userId').value);
+
+    setLoading('btn-add-task', true);
+    const result = await apiAddTask({ title, description, status, userId });
+    setLoading('btn-add-task', false);
+
+    if (result.success) {
+      showAlert('task-alert', result.message, [], 'success');
+      document.getElementById('title').value = '';
+      document.getElementById('description').value = '';
+      document.getElementById('status').value = 'Todo';
+      document.getElementById('userId').value = '';
+      setTimeout(() => { window.location = 'tasks.html'; }, 1200);
+    } else {
+      showAlert('task-alert', result.message, result.errors);
+    }
+  }
+
+  populateUserDropdown('userId');
+    </script>
+</body>
+</html>

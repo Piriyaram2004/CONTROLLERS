@@ -7,4 +7,8 @@
     <RootNamespace>TASK_MANAGEMENT_SYSTEM</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+
 </Project>

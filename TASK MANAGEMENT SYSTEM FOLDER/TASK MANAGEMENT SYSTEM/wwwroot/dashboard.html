@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav>
+        <a href="dashboard.html" class="brand">TaskManager</a>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="users.html">Users</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="add-task.html">Add Task</a>
+    </nav>
+
+    <div class="container">
+        <h1>Dashboard</h1>
+
+        <div class="stats-grid">
+            <div class="stat-card total">
+                <div class="count" id="count-total">--</div>
+                <div class="label">Total Tasks</div>
+            </div>
+            <div class="stat-card todo">
+                <div class="count" id="count-todo">--</div>
+                <div class="label">Todo</div>
+            </div>
+            <div class="stat-card inprog">
+                <div class="count" id="count-inprog">--</div>
+                <div class="label">In Progress</div>
+            </div>
+            <div class="stat-card done">
+                <div class="count" id="count-done">--</div>
+                <div class="label">Done</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Recent Tasks</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Title</th>
+                            <th>Assigned To</th>
+                            <th>Status</th>
+                            <th>Created</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recent-tasks-body">
+                        <tr><td colspan="5" class="empty-state">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+  async function loadDashboard() {
+    const result = await apiGetTasks();
+    if (!result.success) return;
+
+    const tasks = result.data;
+    const total  = tasks.length;
+    const todo   = tasks.filter(t => t.status === 'Todo').length;
+    const inprog = tasks.filter(t => t.status === 'In Progress').length;
+    const done   = tasks.filter(t => t.status === 'Done').length;
+
+    document.getElementById('count-total').textContent = total;
+    document.getElementById('count-todo').textContent  = todo;
+    document.getElementById('count-inprog').textContent = inprog;
+    document.getElementById('count-done').textContent  = done;
+
+    const tbody = document.getElementById('recent-tasks-body');
+    if (tasks.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="5" class="empty-state">No tasks found.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = tasks.slice(0, 8).map(t => `
+      <tr>
+        <td>${t.taskId}</td>
+        <td>${t.title}</td>
+        <td>${t.userName}</td>
+        <td>${statusBadge(t.status)}</td>
+        <td>${formatDate(t.createdDate)}</td>
+      </tr>
+    `).join('');
+  }
+
+  loadDashboard();
+    </script>
+</body>
+</html>

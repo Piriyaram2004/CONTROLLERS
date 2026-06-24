@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Detail | Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav>
+        <a href="dashboard.html" class="brand">TaskManager</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="users.html" class="active">Users</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="add-task.html">Add Task</a>
+    </nav>
+
+    <div class="container">
+        <div class="flex-row">
+            <a href="users.html" class="btn btn-secondary btn-sm">&larr; Back to Users</a>
+        </div>
+
+        <div class="card" id="user-info-card">
+            <p class="empty-state">Loading user...</p>
+        </div>
+
+        <div class="card">
+            <h2>Assigned Tasks</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Created</th>
+                        </tr>
+                    </thead>
+                    <tbody id="user-tasks-body">
+                        <tr><td colspan="5" class="empty-state">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+  async function loadUserDetail() {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id');
+    if (!id) { window.location = 'users.html'; return; }
+
+    const result = await apiGetUserWithTasks(id);
+    const card = document.getElementById('user-info-card');
+    const tbody = document.getElementById('user-tasks-body');
+
+    if (!result.success) {
+      card.innerHTML = `<p class="empty-state">${result.message}</p>`;
+      tbody.innerHTML = '<tr><td colspan="5" class="empty-state">No data.</td></tr>';
+      return;
+    }
+
+    const u = result.data;
+    card.innerHTML = `
+      <h2>${u.userName}</h2>
+      <div class="user-info-block" style="margin-top:10px">
+        <div class="info-item">
+          <label>User ID</label>
+          <span>${u.userId}</span>
+        </div>
+        <div class="info-item">
+          <label>Email</label>
+          <span>${u.email}</span>
+        </div>
+        <div class="info-item">
+          <label>Total Tasks</label>
+          <span>${u.tasks.length}</span>
+        </div>
+      </div>
+    `;
+
+    if (u.tasks.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="5" class="empty-state">No tasks assigned.</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = u.tasks.map(t => `
+      <tr>
+        <td>${t.taskId}</td>
+        <td>${t.title}</td>
+        <td>${t.description || '-'}</td>
+        <td>${statusBadge(t.status)}</td>
+        <td>${formatDate(t.createdDate)}</td>
+      </tr>
+    `).join('');
+  }
+
+  loadUserDetail();
+    </script>
+</body>
+</html>
