@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TASK MANAGEMENT SYSTEM")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0efcbbe9d603d93f205a70752bdc4ad1547bfc8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+641e19343ddce4c8ac81701e661bdac36197b49b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TASK MANAGEMENT SYSTEM")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TASK MANAGEMENT SYSTEM")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

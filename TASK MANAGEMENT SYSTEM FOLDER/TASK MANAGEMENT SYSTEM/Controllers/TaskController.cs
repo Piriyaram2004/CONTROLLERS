@@ -5,7 +5,7 @@ using TASK_MANAGEMENT_SYSTEM.Services.Interfaces;
 
 namespace TASK_MANAGEMENT_SYSTEM.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/[controller]s")]
     [ApiController]
     public class TaskController : ControllerBase
     {

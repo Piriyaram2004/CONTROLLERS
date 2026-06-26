@@ -2,7 +2,7 @@
 // Task Management System - Shared JS
 // =============================================
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'http://localhost:5272/api';
 
 // ── HELPERS ──────────────────────────────────
 
@@ -41,17 +41,17 @@ function setLoading(btnId, loading) {
 // ── USERS API ────────────────────────────────
 
 async function apiGetUsers() {
-    const res = await fetch(`${API_BASE}/users`);
+    const res = await fetch(`${API_BASE}/Users`);
     return res.json();
 }
 
 async function apiGetUser(id) {
-    const res = await fetch(`${API_BASE}/users/${id}`);
+    const res = await fetch(`${API_BASE}/Users/${id}`);
     return res.json();
 }
 
 async function apiAddUser(data) {
-    const res = await fetch(`${API_BASE}/users`, {
+    const res = await fetch(`${API_BASE}/Users`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data)
@@ -60,29 +60,29 @@ async function apiAddUser(data) {
 }
 
 async function apiGetUserWithTasks(id) {
-    const res = await fetch(`${API_BASE}/users/${id}/tasks`);
+    const res = await fetch(`${API_BASE}/Users/${id}/tasks`);
     return res.json();
 }
 
 // ── TASKS API ─────────────────────────────────
 
 async function apiGetTasks() {
-    const res = await fetch(`${API_BASE}/tasks`);
+    const res = await fetch(`${API_BASE}/Tasks`);
     return res.json();
 }
 
 async function apiGetTask(id) {
-    const res = await fetch(`${API_BASE}/tasks/${id}`);
+    const res = await fetch(`${API_BASE}/Tasks/${id}`);
     return res.json();
 }
 
 async function apiSearchTasks(name) {
-    const res = await fetch(`${API_BASE}/tasks/search?name=${encodeURIComponent(name)}`);
+    const res = await fetch(`${API_BASE}/Tasks/search?name=${encodeURIComponent(name)}`);
     return res.json();
 }
 
 async function apiAddTask(data) {
-    const res = await fetch(`${API_BASE}/tasks`, {
+    const res = await fetch(`${API_BASE}/Tasks`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data)
@@ -91,7 +91,7 @@ async function apiAddTask(data) {
 }
 
 async function apiUpdateTask(id, data) {
-    const res = await fetch(`${API_BASE}/tasks/${id}`, {
+    const res = await fetch(`${API_BASE}/Tasks/${id}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data)
@@ -100,7 +100,7 @@ async function apiUpdateTask(id, data) {
 }
 
 async function apiChangeStatus(id, status) {
-    const res = await fetch(`${API_BASE}/tasks/${id}/status`, {
+    const res = await fetch(`${API_BASE}/Tasks/${id}/status`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ status })
@@ -109,7 +109,7 @@ async function apiChangeStatus(id, status) {
 }
 
 async function apiDeleteTask(id) {
-    const res = await fetch(`${API_BASE}/tasks/${id}`, { method: 'DELETE' });
+    const res = await fetch(`${API_BASE}/Tasks/${id}`, { method: 'DELETE' });
     return res.json();
 }
 

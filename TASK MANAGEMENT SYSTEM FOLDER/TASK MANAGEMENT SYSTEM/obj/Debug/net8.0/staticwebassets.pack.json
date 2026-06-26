@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\add-task.html",
+      "PackagePath": "staticwebassets\\add-task.html"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\dashboard.html",
+      "PackagePath": "staticwebassets\\dashboard.html"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\edit-task.html",
+      "PackagePath": "staticwebassets\\edit-task.html"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\style.css",
+      "PackagePath": "staticwebassets\\style.css"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\tasks.html",
+      "PackagePath": "staticwebassets\\tasks.html"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\user-detail.html",
+      "PackagePath": "staticwebassets\\user-detail.html"
+    },
+    {
+      "Id": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\users.html",
+      "PackagePath": "staticwebassets\\users.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.TASK MANAGEMENT SYSTEM.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.TASK MANAGEMENT SYSTEM.props",
+      "PackagePath": "build\\TASK MANAGEMENT SYSTEM.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.TASK MANAGEMENT SYSTEM.props",
+      "PackagePath": "buildMultiTargeting\\TASK MANAGEMENT SYSTEM.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.TASK MANAGEMENT SYSTEM.props",
+      "PackagePath": "buildTransitive\\TASK MANAGEMENT SYSTEM.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

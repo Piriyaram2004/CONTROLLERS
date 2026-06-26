@@ -1,8 +1,0 @@
-wwwroot\app.js
-wwwroot\dashboard.html
-wwwroot\style.css
-wwwroot\add-task.html
-wwwroot\users.html
-wwwroot\user-detail.html
-wwwroot\tasks.html
-wwwroot\edit-task.html

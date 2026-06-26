@@ -3,12 +3,36 @@
   "WorkspaceRootPath": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\add-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\add-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\users.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\users.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\user-detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\user-detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\tasks.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\tasks.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\edit-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\edit-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,64 +43,12 @@
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\implementations\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\implementations\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\edit-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\edit-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\tasks.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\tasks.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\add-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\add-task.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\wwwroot\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:wwwroot\\app.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\task management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:task management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -85,6 +57,14 @@
     {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\implementations\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:repositories\\implementations\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:repositories\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -99,6 +79,10 @@
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:dtos\\createtaskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\dtos\\taskitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:dtos\\taskitemresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -111,16 +95,28 @@
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:dtos\\userwithtasksdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:repositories\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\implementations\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\implementations\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|z:\\taskmanagement git clone\\controllers\\task management system folder\\task management system\\task management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EE9EF611-0B88-4C3A-BE15-4D347EAF0031}|TASK MANAGEMENT SYSTEM.csproj|solutionrelative:task management system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -134,106 +130,308 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "edit-task.html",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\edit-task.html",
-              "RelativeDocumentMoniker": "wwwroot\\edit-task.html",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\edit-task.html",
-              "RelativeToolTip": "wwwroot\\edit-task.html",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAGkAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-06-24T04:15:11.446Z",
-              "EditorCaption": ""
+              "DocumentIndex": 4,
+              "Title": "style.css",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\style.css",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\style.css",
+              "RelativeToolTip": "wwwroot\\style.css",
+              "ViewState": "AQIAAEYBAAAAAAAAAAAqwG4BAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-24T04:08:25.419Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "add-task.html",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\add-task.html",
-              "RelativeDocumentMoniker": "wwwroot\\add-task.html",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\add-task.html",
-              "RelativeToolTip": "wwwroot\\add-task.html",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAAD4AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-06-24T04:14:37.512Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "tasks.html",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\tasks.html",
               "RelativeDocumentMoniker": "wwwroot\\tasks.html",
               "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\tasks.html",
               "RelativeToolTip": "wwwroot\\tasks.html",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHMAAAAgAAAAAAAAAA==",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAqwH4AAAAHAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-06-24T04:14:00.373Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "user-detail.html",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\user-detail.html",
-              "RelativeDocumentMoniker": "wwwroot\\user-detail.html",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\user-detail.html",
-              "RelativeToolTip": "wwwroot\\user-detail.html",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAcwGYAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-06-24T04:13:28.126Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "users.html",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\users.html",
               "RelativeDocumentMoniker": "wwwroot\\users.html",
               "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\users.html",
               "RelativeToolTip": "wwwroot\\users.html",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAFAAAAAEAAAAAAAAAA==",
+              "ViewState": "AQIAADsAAAAAAAAAAAAqwEsAAAAQAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-06-24T04:12:53.85Z",
+              "WhenOpened": "2026-06-24T04:12:53.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "user-detail.html",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\user-detail.html",
+              "RelativeDocumentMoniker": "wwwroot\\user-detail.html",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\user-detail.html",
+              "RelativeToolTip": "wwwroot\\user-detail.html",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAqwGcAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-24T04:13:28.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add-task.html",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\add-task.html",
+              "RelativeDocumentMoniker": "wwwroot\\add-task.html",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\add-task.html",
+              "RelativeToolTip": "wwwroot\\add-task.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-24T04:14:37.512Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
+              "Title": "edit-task.html",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\edit-task.html",
+              "RelativeDocumentMoniker": "wwwroot\\edit-task.html",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\edit-task.html",
+              "RelativeToolTip": "wwwroot\\edit-task.html",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAqwGkAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-24T04:15:11.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "dashboard.html",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\dashboard.html",
               "RelativeDocumentMoniker": "wwwroot\\dashboard.html",
               "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\dashboard.html",
               "RelativeToolTip": "wwwroot\\dashboard.html",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "ViewState": "AQIAADoAAAAAAAAAAAAqwGIAAAAHAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
               "WhenOpened": "2026-06-24T04:11:37.881Z"
             },
             {
               "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAowCoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T03:27:01.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAowDUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:48:13.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TaskController.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "Controllers\\TaskController.cs",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAowI4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:47:36.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:37:27.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ITaskService.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ITaskService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:38:13.817Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "style.css",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\style.css",
-              "RelativeDocumentMoniker": "wwwroot\\style.css",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\style.css",
-              "RelativeToolTip": "wwwroot\\style.css",
-              "ViewState": "AgIAAOIAAAAAAAAAAAAcwGEBAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-06-24T04:08:25.419Z"
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAIwJcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:33:08.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\TaskRepository.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\TaskRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\TaskRepository.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAowIQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:35:50.297Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "app.js",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\app.js",
-              "RelativeDocumentMoniker": "wwwroot\\app.js",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\wwwroot\\app.js",
-              "RelativeToolTip": "wwwroot\\app.js",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAIEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-24T04:07:57.609Z"
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:10:16.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ITaskRepository.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\ITaskRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ITaskRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:15:18.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\ApiResponse.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "DTOs\\ApiResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T04:45:51.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChangeStatusDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ChangeStatusDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\ChangeStatusDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ChangeStatusDto.cs",
+              "RelativeToolTip": "DTOs\\ChangeStatusDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:01:35.712Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
+              "Title": "CreateTaskItemDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateTaskItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateTaskItemDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateTaskItemDto.cs",
+              "RelativeToolTip": "DTOs\\CreateTaskItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T02:47:35.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateUserDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "DTOs\\CreateUserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T05:28:11.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TaskItemResponseDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\TaskItemResponseDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\TaskItemResponseDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\TaskItemResponseDto.cs",
+              "RelativeToolTip": "DTOs\\TaskItemResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:17:00.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateTaskItemDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UpdateTaskItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateTaskItemDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UpdateTaskItemDto.cs",
+              "RelativeToolTip": "DTOs\\UpdateTaskItemDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T03:00:35.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserWithTasksDto.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UserWithTasksDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserWithTasksDto.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UserWithTasksDto.cs",
+              "RelativeToolTip": "DTOs\\UserWithTasksDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T02:52:14.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\TaskItem.cs",
+              "RelativeToolTip": "Models\\TaskItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T05:13:39.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T05:21:48.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
               "Title": "TASK MANAGEMENT SYSTEM.csproj",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\TASK MANAGEMENT SYSTEM.csproj",
               "RelativeDocumentMoniker": "TASK MANAGEMENT SYSTEM.csproj",
@@ -245,7 +443,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 25,
               "Title": "TaskService.cs",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Implementations\\TaskService.cs",
               "RelativeDocumentMoniker": "Services\\Implementations\\TaskService.cs",
@@ -253,24 +451,11 @@
               "RelativeToolTip": "Services\\Implementations\\TaskService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:38:41.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-24T03:38:41.455Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "ITaskService.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\ITaskService.cs",
-              "RelativeDocumentMoniker": "Services\\Interfaces\\ITaskService.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\ITaskService.cs",
-              "RelativeToolTip": "Services\\Interfaces\\ITaskService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:38:13.817Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 27,
               "Title": "UserService.cs",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Implementations\\UserService.cs",
               "RelativeDocumentMoniker": "Services\\Implementations\\UserService.cs",
@@ -282,43 +467,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\IUserService.cs",
-              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Services\\Interfaces\\IUserService.cs",
-              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:37:27.424Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "TaskRepository.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\TaskRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Implementations\\TaskRepository.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\TaskRepository.cs",
-              "RelativeToolTip": "Repositories\\Implementations\\TaskRepository.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAowA8AAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:35:50.297Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\UserRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Implementations\\UserRepository.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Implementations\\UserRepository.cs",
-              "RelativeToolTip": "Repositories\\Implementations\\UserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:33:08.744Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 26,
               "Title": "appsettings.json",
               "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -326,180 +475,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-24T03:26:52.576Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "TaskItemResponseDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\TaskItemResponseDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\TaskItemResponseDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\TaskItemResponseDto.cs",
-              "RelativeToolTip": "DTOs\\TaskItemResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:17:00.138Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ITaskRepository.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\ITaskRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ITaskRepository.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\ITaskRepository.cs",
-              "RelativeToolTip": "Repositories\\Interfaces\\ITaskRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:15:18.604Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "IUserRepository.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\IUserRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Repositories\\Interfaces\\IUserRepository.cs",
-              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:10:16.091Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "ChangeStatusDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ChangeStatusDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ChangeStatusDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ChangeStatusDto.cs",
-              "RelativeToolTip": "DTOs\\ChangeStatusDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:01:35.712Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "UpdateTaskItemDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UpdateTaskItemDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\UpdateTaskItemDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UpdateTaskItemDto.cs",
-              "RelativeToolTip": "DTOs\\UpdateTaskItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T03:00:35.412Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "UserWithTasksDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UserWithTasksDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\UserWithTasksDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\UserWithTasksDto.cs",
-              "RelativeToolTip": "DTOs\\UserWithTasksDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T02:52:14.732Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "CreateTaskItemDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateTaskItemDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\CreateTaskItemDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateTaskItemDto.cs",
-              "RelativeToolTip": "DTOs\\CreateTaskItemDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T02:47:35.523Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "CreateUserDto.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateUserDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\CreateUserDto.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\CreateUserDto.cs",
-              "RelativeToolTip": "DTOs\\CreateUserDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T05:28:11.755Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "User.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\User.cs",
-              "RelativeDocumentMoniker": "Models\\User.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\User.cs",
-              "RelativeToolTip": "Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T05:21:48.524Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "TaskItem.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\TaskItem.cs",
-              "RelativeDocumentMoniker": "Models\\TaskItem.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Models\\TaskItem.cs",
-              "RelativeToolTip": "Models\\TaskItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T05:13:39.463Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\UserController.cs",
-              "RelativeToolTip": "Controllers\\UserController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwDYAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T04:48:13.668Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TaskController.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\TaskController.cs",
-              "RelativeDocumentMoniker": "Controllers\\TaskController.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Controllers\\TaskController.cs",
-              "RelativeToolTip": "Controllers\\TaskController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwI4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T04:47:36.039Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "ApiResponse.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ApiResponse.cs",
-              "RelativeDocumentMoniker": "DTOs\\ApiResponse.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\DTOs\\ApiResponse.cs",
-              "RelativeToolTip": "DTOs\\ApiResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T04:45:51.609Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "Z:\\TASKMANAGEMENT GIT CLONE\\CONTROLLERS\\TASK MANAGEMENT SYSTEM FOLDER\\TASK MANAGEMENT SYSTEM\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA2wCMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T03:27:01.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-24T03:26:52.576Z"
             }
           ]
         }

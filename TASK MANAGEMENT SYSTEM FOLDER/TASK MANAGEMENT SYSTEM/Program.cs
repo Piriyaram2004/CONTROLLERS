@@ -12,6 +12,16 @@ namespace TASK_MANAGEMENT_SYSTEM
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
+            // In Program.cs, add before builder.Build():
+            builder.Services.AddCors(options =>
+            {
+                options.AddDefaultPolicy(policy =>
+                {
+                    policy.AllowAnyOrigin()
+                          .AllowAnyMethod()
+                          .AllowAnyHeader();
+                });
+            });
 
             builder.Services.AddControllers();
             builder.Services.AddEndpointsApiExplorer();
@@ -23,6 +33,10 @@ namespace TASK_MANAGEMENT_SYSTEM
             builder.Services.AddScoped<ITaskService, TaskService>();
             var app = builder.Build();
 
+
+
+            // Then after var app = builder.Build(), add:
+
             // Configure the HTTP request pipeline.
             app.UseDefaultFiles(new DefaultFilesOptions
             {
@@ -30,7 +44,7 @@ namespace TASK_MANAGEMENT_SYSTEM
             });
             app.UseStaticFiles();
 
-     
+            app.UseCors();
             app.UseHttpsRedirection();
             app.UseAuthorization();
             app.MapControllers();
